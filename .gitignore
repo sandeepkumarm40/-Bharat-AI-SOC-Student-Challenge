@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+env/
+
+# Data & Models (Local only, too large for GitHub)
+knowledge_base.db
+knowledge_base.sqlite
+llama_bin/
+model/
+model_llm/
+piper/
+vits-piper-hi_IN-priyamvada-medium/
+*.wav
+*.log

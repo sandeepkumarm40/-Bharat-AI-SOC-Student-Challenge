@@ -1,0 +1,10 @@
+vosk==0.3.45
+sqlite3
+datetime
+argparse
+hashlib
+json
+subprocess
+time
+re
+os

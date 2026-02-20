@@ -1,4 +1,4 @@
-# 🎙️ रानी (Rani) — Offline Hindi Voice Assistant
+# Rani: Offline Hindi Voice Assistant
 ### Bharat AI SOC Challenge | Version 3.0
 
 Rani is a fully **offline Hindi voice assistant** built for rural India. It runs on a **Raspberry Pi 4/5**, understands spoken Hindi using **Vosk ASR**, speaks back using **Piper TTS**, and answers from a **local SQLite knowledge base** — no internet required.
@@ -25,7 +25,7 @@ amd/
 
 ---
 
-## 🚀 How to Start Rani on Raspberry Pi
+## How to Start Rani on Raspberry Pi
 
 1. **Prerequisites:** Ensure you have Vosk, Piper, and llama-cli installed on the Pi.
 2. **Launch:**
@@ -36,7 +36,7 @@ python3 main.py
 
 ---
 
-## 🗃️ Knowledge Base
+## Knowledge Base
 
 Rani has a multi-layer knowledge system:
 
@@ -61,7 +61,7 @@ english_key,hindi_key,hindi_answer,category
 
 ---
 
-## 🔊 Audio Setup
+## Audio Setup
 
 | Component | Device | Tool |
 |---|---|---|
@@ -84,7 +84,7 @@ pkill -x aplay; pkill -x arecord
 
 ---
 
-## 🧠 ASR Fixes & Bridge Dictionary (info_utils.py)
+## ASR Fixes & Bridge Dictionary (info_utils.py)
 
 Vosk sometimes mishears Hindi. Two correction layers exist:
 
@@ -97,7 +97,7 @@ Vosk sometimes mishears Hindi. Two correction layers exist:
 
 ---
 
-## 🛠️ Deploying Updates (Windows → Pi)
+## Deploying Updates (Windows -> Pi)
 
 ```
 1. Run PUSH_UPDATE.cmd on your Windows PC
@@ -110,7 +110,7 @@ Vosk sometimes mishears Hindi. Two correction layers exist:
 
 ---
 
-## 📋 Sample Questions (100_QUESTIONS_FOR_RANI.txt)
+## Sample Questions (100_QUESTIONS_FOR_RANI.txt)
 
 Rani can answer questions in natural Hindi such as:
 - `"ताज महल कहाँ है?"` — Taj Mahal location
@@ -122,7 +122,7 @@ Rani can answer questions in natural Hindi such as:
 
 ---
 
-## 📊 Knowledge Base Stats
+## Knowledge Base Stats
 
 | Category | Approx. Facts |
 |---|---|
@@ -136,7 +136,7 @@ Rani can answer questions in natural Hindi such as:
 
 ---
 
-## ⚙️ Hardware Requirements
+## Hardware Requirements
 
 | Component | Minimum | Recommended |
 |---|---|---|
@@ -147,7 +147,7 @@ Rani can answer questions in natural Hindi such as:
 
 ---
 
-## 🔧 Known Limitations
+## Known Limitations
 
 1. **LLM Speed**: Llama 3.2 1B generates in ~5–15s on Pi 4; Pi 5 is faster.
 2. **Hindi Numbers**: ASR sometimes mishears numbers (1, 2, 3 → एक, दो, तीन).
